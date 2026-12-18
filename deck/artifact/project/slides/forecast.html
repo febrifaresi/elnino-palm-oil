@@ -1,0 +1,27 @@
+<section id="forecast" class="light">
+<p class="eyebrow">Does it help forecasting?</p>
+<h2>El Niño information sharpens forecasts exactly when the dip arrives</h2>
+<div style="position:absolute;left:128px;top:330px;width:1080px">
+<p class="legend"><span class="sw" style="background:#A39E93"></span>all months, 2010–2026 <span class="sw" style="background:#D9B8AE;margin-left:28px"></span>6–18 months after strong El Niños</p>
+<div class="brow"><p class="bname">Same month last year</p>
+<div class="bars"><div class="bar" style="width:469px;background:#A39E93"></div><p class="bval">9.5%</p>
+<div class="bar" style="width:543px;background:#D9B8AE"></div><p class="bval">11.0%</p></div></div><div class="brow"><p class="bname">Holt-Winters (ETS)</p>
+<div class="bars"><div class="bar" style="width:499px;background:#A39E93"></div><p class="bval">10.1%</p>
+<div class="bar" style="width:449px;background:#D9B8AE"></div><p class="bval">9.1%</p></div></div><div class="brow"><p class="bname">Gradient boosting + El Niño</p>
+<div class="bars"><div class="bar" style="width:463px;background:#A39E93"></div><p class="bval">9.4%</p>
+<div class="bar" style="width:515px;background:#D9B8AE"></div><p class="bval">10.5%</p></div></div><div class="brow"><p class="bname">Ridge, no weather</p>
+<div class="bars"><div class="bar" style="width:391px;background:#A39E93"></div><p class="bval">7.9%</p>
+<div class="bar" style="width:431px;background:#D9B8AE"></div><p class="bval">8.7%</p></div></div><div class="brow hl"><p class="bname">Ridge + El Niño & weather</p>
+<div class="bars"><div class="bar" style="width:370px;background:#0E7A55"></div><p class="bval">7.5%</p>
+<div class="bar" style="width:325px;background:#C2452D"></div><p class="bval">6.6%</p></div></div>
+<p class="small" style="margin-top:12px">Mean absolute % error over horizons 1–12 months; every forecast re-trained on data available at the time.</p>
+</div>
+<div style="position:absolute;left:1300px;top:340px;width:492px">
+<h3>After strong El Niños</h3>
+<p class="body">9 months ahead: <b>9.4% → 5.1%</b> (p = 0.01)</p>
+<p class="body">12 months ahead: <b>8.2% → 4.9%</b> (p = 0.02)</p>
+<p class="body">3 months ahead: no gain. The bunches are already on the palm.</p>
+<p class="body">Gradient boosting overfits ~200 training months; the simple model wins.</p>
+</div>
+<aside>Rolling origin, not a random split: neighbouring months share weather and trees, so a random split would leak the future and overstate skill.</aside>
+</section>

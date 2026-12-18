@@ -1,0 +1,66 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-17T23:09:42Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "El Niño and Malaysian Palm Oil",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "answer",
+  "context",
+  "data",
+  "timing",
+  "size",
+  "events",
+  "channel",
+  "states",
+  "forecast",
+  "outlook",
+  "implications",
+  "caveats",
+  "links",
+  "appendix"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The question, the answer and why it matters now",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Data and pipeline",
+   "start": "data"
+  },
+  "s3": {
+   "description": "Findings: timing, size, events, channel, states",
+   "start": "timing"
+  },
+  "s4": {
+   "description": "Forecasting and the 2027 outlook",
+   "start": "forecast"
+  },
+  "s5": {
+   "description": "Implications, limits and links",
+   "start": "implications"
+  }
+ },
+ "faces": {
+  "newsreader": {
+   "family": "Newsreader",
+   "href": "https://fonts.googleapis.com/css2?family=Newsreader:wght@400..700&display=swap"
+  },
+  "instrument-sans": {
+   "family": "Instrument Sans",
+   "href": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap"
+  }
+ },
+ "designSystems": []
+}

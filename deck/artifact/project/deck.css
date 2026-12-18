@@ -1,0 +1,55 @@
+section { padding:128px; background:#FAF6EE; color:#1E2A24; font-family:'Instrument Sans', Arial, sans-serif; font-size:28px; box-sizing:border-box; }
+section.dark, section.cover { background:#13261E; color:#EFE8D8; }
+h1 { font-family:'Newsreader', Georgia, serif; font-size:112px; line-height:1.02; font-weight:600; margin:0; color:#EFE8D8; letter-spacing:-0.01em; }
+h2 { font-family:'Newsreader', Georgia, serif; font-size:64px; line-height:1.08; font-weight:600; margin:0 0 40px 0; color:#1E2A24; max-width:1500px; }
+h2.ondark, h3.ondark { color:#EFE8D8; }
+h3 { font-family:'Instrument Sans', Arial, sans-serif; font-size:28px; font-weight:600; margin:0 0 10px 0; color:#1E2A24; }
+.eyebrow { font-size:24px; letter-spacing:0.12em; text-transform:uppercase; font-weight:600; color:#0E7A55; margin:0 0 20px 0; }
+.eyebrow.light { color:#8FC9AE; }
+.cover h1 { margin-top:150px; max-width:1500px; }
+.cover-sub { font-family:'Newsreader', Georgia, serif; font-size:44px; color:#D9D1BF; margin:28px 0 0 0; max-width:1400px; }
+.cover-meta { font-size:24px; color:#A9B8AF; margin:96px 0 0 0; max-width:1500px; }
+.body { font-size:28px; line-height:1.4; color:#46524C; margin:0 0 20px 0; }
+.small { font-size:24px; line-height:1.4; color:#46524C; margin:0; }
+.ondark2 { color:#C9D6CE; }
+.num { font-family:'Newsreader', Georgia, serif; font-size:120px; line-height:1; font-weight:600; margin:0 0 16px 0; color:#1E2A24; }
+.num.ondark { color:#EFE8D8; font-size:88px; }
+.num.accent { color:#C2452D; }
+.num-m { font-family:'Newsreader', Georgia, serif; font-size:72px; line-height:1; font-weight:600; margin:0 0 14px 0; color:#1E2A24; }
+.trio { display:grid; grid-template-columns:1fr 1fr 1fr; gap:56px; margin-top:40px; }
+.stat { border-top:3px solid #1E2A24; padding-top:28px; }
+.row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:56px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:start; }
+.quad { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:32px; margin-top:24px; }
+.card { background:#FFFDF8; border:2px solid #E1D9C8; border-radius:12px; padding:32px 28px; box-sizing:border-box; }
+.card-d { background:#1C3429; border-radius:12px; padding:32px 28px; box-sizing:border-box; }
+.dark-cards { margin-top:56px; }
+.tbl { border-collapse:collapse; width:100%; font-size:24px; }
+.tbl th { text-align:left; font-weight:600; color:#6B675F; border-bottom:2px solid #1E2A24; padding:10px 12px; }
+.tbl td { border-bottom:1px solid #E1D9C8; padding:12px 12px; color:#1E2A24; }
+.tbl .r { text-align:right; }
+.tbl.compact td { padding:10px 12px; }
+.side h3 { margin-top:0; }
+.list { margin:0; padding-left:32px; }
+.list li { font-size:28px; line-height:1.4; color:#46524C; margin-bottom:22px; }
+.lbl, .axis, .axis-l, .callout, .tiny { position:absolute; margin:0; white-space:nowrap; }
+.axis { font-size:24px; color:#6B675F; }
+.axis-l { font-size:24px; color:#1E2A24; }
+.tiny { font-size:24px; color:#1E2A24; font-weight:600; }
+.callout { font-size:26px; color:#1E2A24; font-weight:600; }
+.note h3 { margin-top:0; }
+.legend { font-size:24px; color:#46524C; margin:0 0 20px 0; }
+.sw { display:inline-block; width:22px; height:22px; border-radius:4px; vertical-align:-3px; margin-right:8px; }
+.brow { display:grid; grid-template-columns:330px 1fr; align-items:center; margin-bottom:18px; }
+.bname { font-size:24px; color:#46524C; margin:0; }
+.brow.hl .bname { color:#1E2A24; font-weight:600; }
+.bars { display:grid; grid-template-columns:auto 1fr; row-gap:6px; column-gap:12px; align-items:center; }
+.bar { height:26px; border-radius:0 5px 5px 0; }
+.bval { font-size:24px; color:#1E2A24; margin:0; }
+.vbars { display:flex; align-items:flex-end; gap:14px; height:520px; margin:12px 0 20px 0; }
+.vcol { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; width:64px; }
+.vbar { width:64px; border-radius:5px 5px 0 0; }
+.vval { font-size:24px; color:#1E2A24; margin:0 0 8px 0; }
+.vlab { font-size:24px; color:#6B675F; margin:10px 0 0 0; }
+a { color:#0E7A55; }
+code { font-family:'Courier New', monospace; font-size:24px; }

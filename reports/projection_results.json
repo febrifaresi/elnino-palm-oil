@@ -1,0 +1,69 @@
+{
+  "actual_2025_mt": 20.283475,
+  "estimate_2026_mt": 20.520829849826885,
+  "forecast_12m": {
+    "from": "2026-12-01",
+    "to": "2027-11-01",
+    "enso_total_mt": 19.559872632848204,
+    "base_total_mt": 20.344734068492404,
+    "enso_vs_base_pct": -3.857811230178254,
+    "lo80_total_mt": 17.097453372529124,
+    "hi80_total_mt": 21.74773480746311,
+    "jan_nov_2027_enso_mt": 17.82104778302132,
+    "jan_nov_2027_scenario_mt": 17.259026762874115
+  },
+  "scenario_annual": {
+    "2027": {
+      "neutral_mt": 20.20585291346879,
+      "central_mt": 18.76767632460024,
+      "low_mt": 17.931102993473814,
+      "high_mt": 19.613990784514627,
+      "central_vs_neutral_pct": -7.117623764893832,
+      "central_vs_2025_pct": -7.473071923818564
+    },
+    "2028": {
+      "neutral_mt": 20.252228150633403,
+      "central_mt": 20.323459926638506,
+      "low_mt": 19.92747763740681,
+      "high_mt": 20.392291713352176,
+      "central_vs_neutral_pct": 0.3517231559672984,
+      "central_vs_2025_pct": 0.1971305540027446
+    }
+  },
+  "deepest_month": {
+    "tau": "2027-09-01",
+    "pct_vs_neutral": -9.635877138174942
+  },
+  "peak_oni_window": 2.5442105263157893,
+  "max_oni_in_sample": 2.59,
+  "price_context": [
+    {
+      "peak": "1997-12-01",
+      "price_at_peak": 498.7,
+      "price_chg_6m_pct": 17.0,
+      "price_chg_12m_pct": 16.3,
+      "stock_chg_12m_pct": NaN
+    },
+    {
+      "peak": "2009-12-01",
+      "price_at_peak": 727.6,
+      "price_chg_6m_pct": 5.1,
+      "price_chg_12m_pct": 61.0,
+      "stock_chg_12m_pct": -27.8
+    },
+    {
+      "peak": "2015-12-01",
+      "price_at_peak": 520.6,
+      "price_chg_6m_pct": 18.8,
+      "price_chg_12m_pct": 36.7,
+      "stock_chg_12m_pct": -36.7
+    },
+    {
+      "peak": "2023-12-01",
+      "price_at_peak": 783.3,
+      "price_chg_6m_pct": 7.0,
+      "price_chg_12m_pct": 44.0,
+      "stock_chg_12m_pct": -25.4
+    }
+  ]
+}

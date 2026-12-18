@@ -1,0 +1,16 @@
+<section id="appendix" class="light">
+<p class="eyebrow">Appendix · method</p>
+<h2>Models and how they were tested</h2>
+<div class="two">
+<div>
+<h3>Effect model</h3>
+<p class="small">log(CPO per day) ~ month + Ramadan/Eid shares + natural spline trend (7 df) + mean ONI 6–14 months earlier. Newey–West errors (12 lags). 323 months, 13 units.</p>
+<h3 style="margin-top:28px">Forecast model</h3>
+<p class="small">Direct ridge per horizon 1–12: calendar, recent output, growth, plus ONI over the observed part of the window, latest ONI, temperature and rain anomalies. ONI used with its one-month publication lag. Rolling origin Jan 2010 – Oct 2026, re-trained monthly, 2,358 forecasts per model; Diebold–Mariano tests.</p>
+</div>
+<table class="tbl compact">
+<tr><th>Model</th><th class="r">MAPE all</th><th class="r">After El Niño</th><th class="r">RMSE kt</th></tr>
+<tr><td>Ridge + El Niño & weather</td><td class='r'>7.52%</td><td class='r'>6.60%</td><td class='r'>146</td></tr><tr><td>Ridge, no weather</td><td class='r'>7.94%</td><td class='r'>8.75%</td><td class='r'>153</td></tr><tr><td>Gradient boosting + El Niño</td><td class='r'>9.40%</td><td class='r'>10.46%</td><td class='r'>184</td></tr><tr><td>Same month last year</td><td class='r'>9.52%</td><td class='r'>11.04%</td><td class='r'>187</td></tr><tr><td>Holt-Winters (ETS)</td><td class='r'>10.13%</td><td class='r'>9.12%</td><td class='r'>199</td></tr><tr><td>Last year + trend</td><td class='r'>10.84%</td><td class='r'>12.50%</td><td class='r'>212</td></tr>
+</table>
+</div>
+</section>

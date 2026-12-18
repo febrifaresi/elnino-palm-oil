@@ -1,0 +1,127 @@
+{
+  "mape_h1_12": {
+    "all": {
+      "ets": 10.13,
+      "gbm_enso": 9.4,
+      "naive_drift": 10.84,
+      "ridge_base": 7.94,
+      "ridge_enso": 7.52,
+      "seasonal_naive": 9.52
+    },
+    "el_nino_aftermath": {
+      "ets": 9.12,
+      "gbm_enso": 10.46,
+      "naive_drift": 12.5,
+      "ridge_base": 8.75,
+      "ridge_enso": 6.6,
+      "seasonal_naive": 11.04
+    }
+  },
+  "dm_tests": [
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 3,
+      "subset": "all",
+      "n": 200,
+      "dm_stat": 0.498317942864252,
+      "p_value": 0.6182599630751093,
+      "a_better": false
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 6,
+      "subset": "all",
+      "n": 197,
+      "dm_stat": -0.40353637338876336,
+      "p_value": 0.6865536821113918,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 9,
+      "subset": "all",
+      "n": 194,
+      "dm_stat": -1.957785810708231,
+      "p_value": 0.05025515109238707,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 12,
+      "subset": "all",
+      "n": 191,
+      "dm_stat": -0.8723053149269026,
+      "p_value": 0.38304183891860544,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 6,
+      "subset": "el_nino_aftermath",
+      "n": 38,
+      "dm_stat": -0.9173114592617442,
+      "p_value": 0.3589794542486292,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 9,
+      "subset": "el_nino_aftermath",
+      "n": 35,
+      "dm_stat": -2.537742471497142,
+      "p_value": 0.011157005086536559,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "ridge_base",
+      "h": 12,
+      "subset": "el_nino_aftermath",
+      "n": 32,
+      "dm_stat": -2.253003791767211,
+      "p_value": 0.024258909890138722,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "seasonal_naive",
+      "h": 3,
+      "subset": "all",
+      "n": 200,
+      "dm_stat": -2.0637172435540005,
+      "p_value": 0.039044533451753224,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "seasonal_naive",
+      "h": 6,
+      "subset": "all",
+      "n": 197,
+      "dm_stat": -2.484944194611891,
+      "p_value": 0.012957174479230359,
+      "a_better": true
+    },
+    {
+      "a": "ridge_enso",
+      "b": "seasonal_naive",
+      "h": 12,
+      "subset": "all",
+      "n": 191,
+      "dm_stat": -2.164320799848541,
+      "p_value": 0.030439737482007182,
+      "a_better": true
+    }
+  ],
+  "origins": [
+    "2010-01-01",
+    "2026-10-01"
+  ],
+  "n_forecasts_per_model": 2358
+}

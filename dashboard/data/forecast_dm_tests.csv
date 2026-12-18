@@ -1,0 +1,11 @@
+a,b,h,subset,n,dm_stat,p_value,a_better
+ridge_enso,ridge_base,3,all,200,0.498317942864252,0.6182599630751093,False
+ridge_enso,ridge_base,6,all,197,-0.40353637338876336,0.6865536821113918,True
+ridge_enso,ridge_base,9,all,194,-1.957785810708231,0.05025515109238707,True
+ridge_enso,ridge_base,12,all,191,-0.8723053149269026,0.38304183891860544,True
+ridge_enso,ridge_base,6,el_nino_aftermath,38,-0.9173114592617442,0.3589794542486292,True
+ridge_enso,ridge_base,9,el_nino_aftermath,35,-2.537742471497142,0.011157005086536559,True
+ridge_enso,ridge_base,12,el_nino_aftermath,32,-2.253003791767211,0.024258909890138722,True
+ridge_enso,seasonal_naive,3,all,200,-2.0637172435540005,0.039044533451753224,True
+ridge_enso,seasonal_naive,6,all,197,-2.484944194611891,0.012957174479230359,True
+ridge_enso,seasonal_naive,12,all,191,-2.164320799848541,0.030439737482007182,True

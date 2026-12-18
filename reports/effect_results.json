@@ -1,0 +1,125 @@
+{
+  "window_months": [
+    6,
+    14
+  ],
+  "main_effect_pct_per_oni": {
+    "est": -4.091446248981178,
+    "lo": -6.505737013087567,
+    "hi": -1.6771554848747907,
+    "t": -3.3215084992684174,
+    "p": 0.0008953225549951122,
+    "n": 323.0
+  },
+  "peak_single_lag": {
+    "lag": 11,
+    "est": -3.878286541215857,
+    "t": -4.23938095306711
+  },
+  "oer_peak_negative": {
+    "lag": 14.0,
+    "est": -0.11249188548447499,
+    "t": -4.040151053193716
+  },
+  "oer_peak_positive": {
+    "lag": 0.0,
+    "est": 0.13091008754198408,
+    "t": 4.469616500830948
+  },
+  "tmax_peak": {
+    "lag": 8.0,
+    "est": -8.37296184820563,
+    "t": -5.163886929071416
+  },
+  "rain_peak": {
+    "lag": 9.0,
+    "est": 2.242153846208726,
+    "t": 6.206296675826962
+  },
+  "units_negative": 13,
+  "units_total": 13,
+  "units_significant_5pct": 10,
+  "event_dose_response_corr": -0.4891873940591002,
+  "event_summary": [
+    {
+      "event": "2002/03",
+      "peak": "2002-11",
+      "peak_oni": 1.19,
+      "strength": "moderate",
+      "months": 9,
+      "mean_dev_pct": 0.9666663676117793,
+      "gap_kt": 128.63953398654155,
+      "complete": true
+    },
+    {
+      "event": "2004/05",
+      "peak": "2004-12",
+      "peak_oni": 0.71,
+      "strength": "weak",
+      "months": 9,
+      "mean_dev_pct": -4.346475173697328,
+      "gap_kt": -464.4016899663011,
+      "complete": true
+    },
+    {
+      "event": "2006/07",
+      "peak": "2006-11",
+      "peak_oni": 0.88,
+      "strength": "weak",
+      "months": 9,
+      "mean_dev_pct": 0.29322536410967515,
+      "gap_kt": 80.11459235813213,
+      "complete": true
+    },
+    {
+      "event": "2009/10",
+      "peak": "2009-12",
+      "peak_oni": 1.5,
+      "strength": "strong",
+      "months": 9,
+      "mean_dev_pct": -9.403871136774079,
+      "gap_kt": -1182.6171217792935,
+      "complete": true
+    },
+    {
+      "event": "2015/16",
+      "peak": "2015-12",
+      "peak_oni": 2.59,
+      "strength": "very_strong",
+      "months": 9,
+      "mean_dev_pct": -7.298417094024757,
+      "gap_kt": -1084.2772235648877,
+      "complete": true
+    },
+    {
+      "event": "2018/19",
+      "peak": "2018-12",
+      "peak_oni": 1.05,
+      "strength": "moderate",
+      "months": 9,
+      "mean_dev_pct": -3.9369969339236497,
+      "gap_kt": -501.70410757690365,
+      "complete": true
+    },
+    {
+      "event": "2019/20",
+      "peak": "2019-12",
+      "peak_oni": 0.75,
+      "strength": "weak",
+      "months": 9,
+      "mean_dev_pct": -2.0220415439441592,
+      "gap_kt": -123.65975735338125,
+      "complete": true
+    },
+    {
+      "event": "2023/24",
+      "peak": "2023-12",
+      "peak_oni": 1.99,
+      "strength": "strong",
+      "months": 9,
+      "mean_dev_pct": -2.991800576751105,
+      "gap_kt": -370.3465591306137,
+      "complete": true
+    }
+  ]
+}

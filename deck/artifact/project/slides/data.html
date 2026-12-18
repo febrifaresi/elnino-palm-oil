@@ -1,0 +1,21 @@
+<section id="data" class="light">
+<p class="eyebrow">Data and pipeline</p>
+<h2>Five public sources, checked before they were trusted</h2>
+<div class="two">
+<table class="tbl">
+<tr><th>Data</th><th>Source</th><th>Months</th></tr>
+<tr><td>CPO output &amp; extraction rate, 11 states</td><td>MPOB (free account)</td><td>2000–2026</td></tr>
+<tr><td>Stocks, exports, fruit price</td><td>MPOB summary</td><td>2008–2026</td></tr>
+<tr><td>El Niño index (ONI)</td><td>NOAA</td><td>1995–2026</td></tr>
+<tr><td>Rain &amp; max temperature, 17 locations</td><td>ERA5 via Open-Meteo</td><td>1998–2026</td></tr>
+<tr><td>Global palm oil price</td><td>IMF via FRED</td><td>1992–2026</td></tr>
+</table>
+<div class="side">
+<h3>Raw → bronze → silver → gold</h3>
+<p class="body">Files kept as-is with a fingerprint; revised MPOB figures; ONI dated to its centre month; weather weighted by each state’s output; Ramadan and Eid shares. 21 data tests: states sum exactly to the national total in all 323 months.</p>
+<h3>Rejected</h3>
+<p class="body">NASA POWER rainfall drifts upward from 2021. Open-Meteo’s default blend switches model in 2017 and lifts rain by ~60%. Pinned to ERA5 instead.</p>
+</div>
+</div>
+<aside>Two weather sources failed simple consistency checks before any modelling. Catching that is part of the work: either would have produced a fake trend in rainfall.</aside>
+</section>
