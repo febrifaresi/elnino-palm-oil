@@ -1,5 +1,7 @@
 # Dashboard
 
+**Live:** https://elnino-palm-oil.streamlit.app
+
 Streamlit app with five tabs: **Outlook 2027**, **The El Niño effect** (lag profiles, event explorer,
 strength vs damage, robustness), **By state**, **Forecast lab** (pick a horizon, compare models,
 Diebold–Mariano tests) and **Data & method**.
