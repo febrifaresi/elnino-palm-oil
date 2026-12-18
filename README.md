@@ -1,6 +1,9 @@
 # El Niño and Malaysian Palm Oil
 
-> **Status: complete.** Slide deck: [`deck/`](deck/) · Dashboard: [`dashboard/`](dashboard/) (Streamlit) · Notebooks: [`notebooks/`](notebooks/)
+> **Status: complete.**
+> **Live dashboard:** [elnino-palm-oil.streamlit.app](https://elnino-palm-oil.streamlit.app) ·
+> **Slide deck (PDF):** [El Niño and Malaysian Palm Oil](deck/El%20Ni%C3%B1o%20and%20Malaysian%20Palm%20Oil.pdf) ·
+> **Notebooks:** [`notebooks/`](notebooks/) · **Write-up:** [reports/findings.md](reports/findings.md)
 
 A strong El Niño is under way: the Oceanic Niño Index reached **+2.73 °C** in Sep–Nov 2026, above
 the 2015/16 peak and the highest on record. El Niño brings hot, dry months to Southeast Asia, and oil
@@ -24,6 +27,14 @@ Full write-up: [reports/findings.md](reports/findings.md) · model details: [rep
 
 ![Lag profile](reports/figures/fig02_lag_profile.png)
 ![Projection](reports/figures/fig10_projection.png)
+
+## Explore
+
+| | |
+|---|---|
+| **[Live dashboard](https://elnino-palm-oil.streamlit.app)** | Outlook 2027 · the El Niño effect (lag profiles, event explorer, robustness) · by state · forecast lab (pick a horizon, compare models) · data & method |
+| **[Slide deck (PDF, 15 slides)](deck/El%20Ni%C3%B1o%20and%20Malaysian%20Palm%20Oil.pdf)** | The answer up front, five findings, forecasting, the 2027 outlook, implications and limits |
+| **[Notebooks](notebooks/)** | 01 pipeline · 02 El Niño effect · 03 forecasting · 04 projection 2027, executed, with the reasoning behind each choice |
 
 ## Palm oil in five lines
 
@@ -65,8 +76,11 @@ switches model in 2017). Provenance in [docs/data_sources.md](docs/data_sources.
 ```bash
 pip install -r requirements.txt
 python run_all.py                     # raw → bronze → silver → gold → tests → models → figures → notebooks
-streamlit run dashboard/app.py        # dashboard (reads dashboard/data only)
+streamlit run dashboard/app.py        # dashboard locally (reads dashboard/data only)
 ```
+
+The hosted dashboard runs on Streamlit Community Cloud from `dashboard/app.py` with
+`dashboard/requirements.txt` (Python 3.12).
 
 `run_all.py` rebuilds everything from `data/raw/` in about three minutes; models are deterministic.
 
@@ -79,8 +93,8 @@ src/              config, ingest_bronze, silver, gold, effect_model, forecast, p
 tests/            data tests for silver and gold
 notebooks/        01 pipeline · 02 El Niño effect · 03 forecasting · 04 projection 2027 (executed)
 reports/          findings, model card, data quality, results JSON, figures/
-dashboard/        Streamlit app + its small data extract + .streamlit theme
-deck/             slide deck (PDF export) and the script that generated its slides
+dashboard/        Streamlit app + its small data extract (theme in .streamlit/ at the root)
+deck/             slide deck PDF and the script that generated its slides
 docs/             data sources, data model
 ```
 
