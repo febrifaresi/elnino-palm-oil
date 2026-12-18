@@ -4,9 +4,8 @@
 event by event, channel, states), forecasting, the 2027 outlook, implications, limits, links and a
 method appendix.
 
-* **Live deck (private to the owner until shared):** https://claude.ai/artifact/GmTpEUcb9XHZJ3bwZNfLY2
-* **PDF:** `El Nino and Malaysian Palm Oil.pdf` in this folder, exported from the deck
-  (Share › Export › PDF).
+* **PDF:** [El Niño and Malaysian Palm Oil.pdf](El%20Ni%C3%B1o%20and%20Malaysian%20Palm%20Oil.pdf)
+* **Live dashboard:** [elnino-palm-oil.streamlit.app](https://elnino-palm-oil.streamlit.app)
 * **Source:** `build_deck.py` writes every slide from the model outputs in `reports/` and
   `data/gold/results/`, so each number on a slide comes from code. `artifact/project/` holds the
   generated slide files.
